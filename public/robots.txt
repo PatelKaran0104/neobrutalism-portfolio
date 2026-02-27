@@ -1,10 +1,65 @@
-# Allow all search engines to crawl everything
+# Allow all legitimate search engines and crawlers
 User-agent: *
 Allow: /
 
-# Block access to specific files (if needed in future)
-# Disallow: /admin/
-# Disallow: /private/
+# ─── Block AI Training Crawlers ───────────────────────────────────────────────
+
+# OpenAI
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+# Anthropic
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Disallow: /
+
+# Meta AI
+User-agent: FacebookBot
+Disallow: /
+
+# Amazon
+User-agent: Amazonbot
+Disallow: /
+
+# Apple AI
+User-agent: Applebot-Extended
+Disallow: /
+
+# Yandex AI
+User-agent: YandexBot
+Disallow: /
+
+# Bytedance / TikTok AI
+User-agent: Bytespider
+Disallow: /
+
+# Common scrapers used for AI datasets
+User-agent: CCBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: omgilibot
+Disallow: /
 
 # Sitemap location
-Sitemap: https://karanpatel.live/sitemap.xml
+# Sitemap: https://karanpatel.live/sitemap.xml
